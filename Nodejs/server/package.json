@@ -10,8 +10,8 @@
   "type": "commonjs",
   "main": "ex1.js",
   "scripts": {
-    "start": "node versioning2",
-    "dev": "nodemon versioning2"
+    "start": "node init && node versioning2",
+    "dev": "node init && nodemon versioning2"
   },
   "dependencies": {
     "body-parser": "^1.20.3",

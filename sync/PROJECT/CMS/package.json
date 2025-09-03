@@ -8,8 +8,8 @@
     "test": "tests"
   },
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js",
     "test": "mocha tests --timeout 5000"
   },
   "keywords": [],
